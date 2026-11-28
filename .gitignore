@@ -28,7 +28,16 @@ go.work.sum
 
 # env file
 .env
+.env.*
+!.env.example
+
+# Local binaries and development tools
+/bin/
+/.bin/
+
+# macOS
+.DS_Store
 
 # Editor/IDE
-# .idea/
+.idea/
 # .vscode/
